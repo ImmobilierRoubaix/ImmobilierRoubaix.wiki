@@ -2,40 +2,39 @@
 <html>
     <head>
         <meta charset="utf-8" />
-        <title>Zozor - Le Site Web</title>
+        <title>Flip Immobilier</title>
     </head>
 
     <body>
         <header>
-            <h1>Zozor</h1>
-            <h2>Carnets de voyage</h2>
+            <h1>Flip Immobilier</h1>
         </header>
         
         <nav>
+			<h2>Menus</h2>
             <ul>
-                <li><a href="#">Accueil</a>
-***
-</li>
-                <li><a href="#">Blog</a></li>
-                <li><a href="#">CV</a></li>
+                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Maison</a></li>
+                <li><a href="#">Appartement</a></li>
+				<li><a href="#">Immeubles</a></li>
+				<li><a href="#">Terrain Nus</a></li>
+				<li><a href="#">Contact</a></li>
             </ul>
         </nav>
         
         <section>
             <aside>
-                <h1>À propos de l'auteur</h1>
-                <p>C'est moi, Zozor ! Je suis né un 23 novembre 2005.</p>
+                <h1>Informations</h1>
+                <p>Adresse:2 rue de la paix,59100 Roubaix</p>
+				<p>Adresse mail:flipagence@gmail.com</p>
+				<p>Numero de telephone:06 12 34 56 78</p>
             </aside>
-            <article>                
-                <h1>Je suis un grand voyageur</h1>
-                <p>Bla bla bla bla (texte de l'article)</p>
-            </article>
+            
         </section>
-        <h1>OUi</h1>
+        
 		
         <footer>
-            <p>Copyright Zozor - Tous droits réservés<br />
-            <a href="#">Me contacter !</a></p>
+            <p>Nous Contacter avec :flipagence@gmail.com </p>
         </footer>
         
     </body>
