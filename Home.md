@@ -13,7 +13,9 @@
         
         <nav>
             <ul>
-                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Accueil</a>
+***
+</li>
                 <li><a href="#">Blog</a></li>
                 <li><a href="#">CV</a></li>
             </ul>
@@ -38,14 +40,3 @@
         
     </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
